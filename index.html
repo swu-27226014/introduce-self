@@ -8,10 +8,16 @@
 </head>
 <body>
     <header>
-        <h1>自己紹介サイト</h1>
+        <nav id="navbar">
+            <ul class="menu">
+                <li><a href="#ME">ME</a></li>
+                <li><a href="#HOBBY">HOBBY</a></li>
+                <li><a href="#FAVORITE">FAVORITE</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <div>
+    <div id="ME">
         <h3>名前</h3>
         <p>阿久津咲千</p>
         <h3>誕生日</h3>
@@ -20,24 +26,30 @@
         <p>栃木県宇都宮市</p>
     </div>
 
+    <div id="HOBBY">
+        <h3>趣味</h3>
+        <p>ゲーム</p>
+        <ul>
+            <li>原神</li>
+            <li>ゼンレスゾーンゼロ</li>
+            <li>学園アイドルマスター</li>
+        </ul>
+    </div>
 
-    <h3>趣味</h3>
-    <p>ゲーム</p>
-    <ul>
-        <li>原神</li>
-        <li>ゼンレスゾーンゼロ</li>
-        <li></li>
-    </ul>
     
-    <div>
+    <div id="FAVORITE">
         <h3>好きな〇〇:</h3>
         <p>好きな食べ物: カツオ、海外の料理</p>
         <p>好きな動物: うさぎ</p>
-        <p>好きなもの: </p><b>クルマ</b>
+        <p>好きなもの: <b>クルマ</b></p>
     </div>
 
     <h3>特に好きなクルマ↓</h3>
-    <p></p>
+    <div class="car-hero">
+        <h1>NSX</h1>
+        <p class="car-subtitle">HONDA / 1990</p>
+        <img src="images/4900913_001H.jpg" alt="Honda NSX">
+    </div>
 
 
 </body>
