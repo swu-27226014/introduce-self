@@ -1,19 +1,19 @@
 :root {
     --ink: #2b2d42;
-    --bg: #f3f8ff;
-    --me: #f08a24;
-    --hobby: #2274c9;
-    --fav: #d7263d;
-    --heart: #ee4c8b;
-    --title: "Fredoka", sans-serif;
+    --bg: #f4f3ff;
+    --me: #2b59d9;
+    --hobby: #6c3fd1;
+    --fav: #b3177d;
+    --heart: #d61f8c;
+    --title: "LINE Seed JP", sans-serif;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-    background: var(--bg) radial-gradient(#cfdcf2 1.5px, transparent 1.5px) 0 0 / 24px 24px;
+    background: var(--bg) radial-gradient(#d6d2f2 1.5px, transparent 1.5px) 0 0 / 24px 24px;
     color: var(--ink);
-    font-family: "Zen Maru Gothic", sans-serif;
-    font-weight: 500;
+    font-family: "LINE Seed JP", sans-serif;
+    font-weight: 400;
     line-height: 1.8;
     overflow-x: hidden;
 }
@@ -40,10 +40,10 @@ header {
     padding: 2px 16px;
     border-radius: 99px;
     color: var(--c);
-    font: 600 1.1rem var(--title);
+    font: 800 1.1rem var(--title);
     text-decoration: none;
 }
-.menu li:nth-child(1) { --c: #a85400; }
+.menu li:nth-child(1) { --c: #2b59d9; }
 .menu li:nth-child(2) { --c: var(--hobby); }
 .menu li:nth-child(3) { --c: var(--fav); }
 .menu a:hover, .menu a:focus-visible { background: var(--c); color: #fff; }
@@ -77,23 +77,23 @@ main { width: min(1000px, 90%); margin: 0 auto; padding: 30px 0 100px; }
     border-radius: 18px;
     background: var(--c);
     color: #fff;
-    font: 600 clamp(2.2rem, 7vw, 4rem)/1.4 var(--title);
+    font: 800 clamp(2.2rem, 7vw, 4rem)/1.4 var(--title);
 }
 h3 { color: var(--c); font-size: 1rem; }
 p, li { font-size: 1.2rem; }
-#ME p { margin-bottom: 16px; border-bottom: 2px dashed #f7c99b; }
+#ME p { margin-bottom: 16px; border-bottom: 2px dashed #b9c8f5; }
 #HOBBY ul { margin-top: 12px; list-style: none; }
 #HOBBY li {
     margin-bottom: 10px;
     padding: 4px 16px;
     border-radius: 99px;
-    background: #e6f1fc;
+    background: #eee8fc;
 }
 img { display: block; max-width: 100%; }
 
 /* 画像は枠線の上に重ねる */
-.gyoza { align-self: end; margin: 0 -14% -80px 0; text-align: center; }
-.gyoza figcaption { font-weight: 700; color: #a85400; transform: rotate(4deg); }
+.gyoza { justify-self: center; width: min(260px, 100%); text-align: center; }
+.gyoza figcaption { font-weight: 700; color: #2b59d9; transform: rotate(4deg); }
 .gyoza img { width: 100%; filter: drop-shadow(0 8px 8px #0003); }
 
 .game-art {
@@ -116,20 +116,94 @@ img { display: block; max-width: 100%; }
 }
 .mini-art { position: absolute; bottom: -20px; left: -70px; width: 130px; }
 
-.car-hero { text-align: center; }
-.car-name { font: 400 5.5rem/1.1 "Racing Sans One", sans-serif; color: var(--fav); }
-.car-subtitle { font-size: 0.95rem; letter-spacing: 0.1em; }
-.car-hero img { width: 135%; max-width: 540px; margin: 0 0 -120px; filter: drop-shadow(0 12px 8px #0004); }
 
 /* スマホ表示 */
 @media (max-width: 700px) {
     header { justify-content: center; }
     .box { grid-template-columns: 1fr; padding: 60px 22px 40px; }
-    .gyoza { margin: 0 0 -70px; }
     .game-art { justify-self: center; width: 70%; margin: 20px 0 -80px; }
     .mini-art { left: -50px; width: 100px; }
-    .car-hero img { width: 100%; margin-bottom: -80px; }
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+}
+
+/* ナビ: サイト名4 : メニュー6 */
+header { display: grid; grid-template-columns: 4fr 6fr; padding-block: 22px; }
+.site-title { font-size: 1.7rem; font-weight: 800; }
+.menu { justify-content: space-evenly; }
+.menu a { font-size: 1.3rem; padding: 6px 20px; }
+
+/* 09.gif を大きく */
+.mini-art { width: 190px; left: -120px; bottom: -30px; }
+
+/* スマホ表示 */
+@media (max-width: 700px) {
+    header { grid-template-columns: 1fr; justify-items: center; padding-block: 12px; }
+    .menu { width: 100%; }
+    .menu a { font-size: 1.05rem; padding: 4px 10px; }
+    .mini-art { width: 140px; left: -60px; }
+}
+
+/* 趣味の欄 */
+#HOBBY { padding-top: 90px; }
+#HOBBY h3 { font-size: 1.8rem; }
+.genre { font-size: 1.7rem; font-weight: 800; }
+
+/* FAVORITE */
+#FAVORITE {
+    min-height: 350px;
+    padding-top: 52px;
+    padding-bottom: 24px;
+    gap: 0;
+}
+
+/* NSXの文字 */
+.car-hero {
+    position: absolute;
+    top: 7%;
+    right: 10%;
+    z-index: 2;
+    text-align: center;
+}
+
+.car-hero .car-name {
+    font: 400 3.8rem/1.05 "Racing Sans One", sans-serif;
+    color: var(--fav);
+    white-space: nowrap;
+}
+
+.car-hero .car-wish {
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+/* クルマの画像 */
+.car-img {
+    width: 125%;
+    max-width: none;
+    margin: 0 -18% -60px -7%;
+    filter: drop-shadow(0 12px 8px #0004);
+}
+
+@media (max-width: 700px) {
+    .car-hero {
+        top: 8%;
+        right: 5%;
+    }
+
+    .car-hero .car-name {
+        font-size: 2.5rem;
+    }
+
+    .car-hero .car-wish {
+        font-size: 0.95rem;
+    }
+
+    .car-img {
+        width: 100%;
+        margin: 8px 0 -60px;
+    }
 }
